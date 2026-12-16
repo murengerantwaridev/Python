@@ -37,3 +37,9 @@ match operation:
         print(f"Multiplication {num1+num2}")
     case _:
         print("Operation unknown")
+
+
+
+
+for i in range(1,6):
+    print("*")
