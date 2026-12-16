@@ -1,4 +1,11 @@
-num1 = float(input("Enter number1?: "))
-num2 = float(input("Enter number2?: "))
-z = num1 / num2
-print(f"{z:.4f}")
+def main():
+    x = int(input("Enter x:"))
+    print("X square is:", square(x))
+
+
+def square(n):
+    return pow(n, 2)
+
+
+
+main()
