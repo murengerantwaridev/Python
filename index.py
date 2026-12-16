@@ -1,4 +1,4 @@
-#----------------- Learning Python ----------------------------
+ #----------------- Learning Python ----------------------------
 #Remainding python3
 #Creating variables
 # this is a variable with a type of string
